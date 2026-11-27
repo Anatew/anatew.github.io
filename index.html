@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0a0d0a">
+  <meta name="description" content="Ananya Tewari's software, machine learning, and IoT portfolio. Explore working demos, research, and project source code.">
+  <meta property="og:title" content="Ananya Tewari | Software, AI &amp; IoT">
+  <meta property="og:description" content="Machine learning, software, and connected-device projects by Ananya Tewari.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://anatew.github.io/">
+  <meta property="og:image" content="https://anatew.github.io/assets/hero.webp">
+  <link rel="canonical" href="https://anatew.github.io/">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="preload" href="assets/hero.webp" as="image">
+  <link rel="stylesheet" href="styles.css">
+  <script src="portfolio.js" defer></script>
+  <title>Ananya Tewari | Software, AI &amp; IoT</title>
+</head>
+<body>
+  <a class="skip" href="#work">Skip to work</a>
+  <header class="hero" id="top">
+    <div class="hero-art" aria-hidden="true"></div>
+    <nav class="nav frame" aria-label="Primary">
+      <a href="#top" class="brand" aria-label="Ananya Tewari, home">
+        <span class="monogram" aria-hidden="true">AT</span><span>Ananya Tewari</span>
+      </a>
+      <div class="nav-links">
+        <a href="#work">Work</a><a href="#about">About</a><a href="#contact" class="nav-contact">Contact</a>
+      </div>
+    </nav>
+    <div class="hero-main frame">
+      <p class="eyebrow">SOFTWARE / AI / IoT</p>
+      <h1>Ananya<br>Tewari<span>.</span></h1>
+      <p class="hero-summary">I build software and machine learning projects, from support workflows to connected devices.</p>
+      <div class="actions">
+        <a class="button primary" href="#work">Explore projects</a>
+        <a class="button outline" href="https://github.com/Anatew">GitHub</a>
+      </div>
+    </div>
+    <div class="hero-foot frame">
+      <span>INDORE, INDIA</span>
+      <span>SOFTWARE &amp; CONNECTED SYSTEMS</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="work frame" id="work">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">PORTFOLIO</p>
+          <h2>Selected work<span>.</span></h2>
+        </div>
+        <div class="filters" role="group" aria-label="Filter projects" hidden>
+          <button type="button" data-filter="all" aria-pressed="true">All work</button>
+          <button type="button" data-filter="ai" aria-pressed="false">AI</button>
+          <button type="button" data-filter="iot" aria-pressed="false">IoT</button>
+          <button type="button" data-filter="software" aria-pressed="false">Software</button>
+        </div>
+      </div>
+      <div class="project-grid">
+        <article class="project" data-tags="ai software">
+          <div class="project-media ticket-media">
+            <div class="demo-head"><span>Ticket routing demo</span><span class="micro">TEXT CLASSIFICATION</span></div>
+            <form id="ticket-form" class="ticket-form">
+              <label for="ticket">Try a sample support message</label>
+              <textarea id="ticket" maxlength="700" rows="2" required>My card was charged twice. Can you refund the payment?</textarea>
+              <div class="ticket-controls">
+                <button class="inline-button" id="classify" type="submit" disabled>Classify</button>
+                <div class="ticket-result" id="ticket-result" role="status">Loading model…</div>
+              </div>
+            </form>
+            <noscript><p class="note">Enable JavaScript to run the model in your browser.</p></noscript>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>Support Ticket Triage</h3><span class="category">APPLIED AI</span></div>
+            <p>Routes support requests into five queues and sends low-confidence predictions for human review.</p>
+            <div class="project-foot"><span>Python · TF-IDF · Logistic regression</span><a href="https://github.com/Anatew/support-ticket-triage">View source</a></div>
+          </div>
+        </article>
+
+        <article class="project" data-tags="ai iot">
+          <div class="project-media energy-media">
+            <div class="demo-head"><span>Hourly electricity demand</span><span class="micro">SYNTHETIC HOLDOUT</span></div>
+            <div class="chart-key" role="group" aria-label="Forecast comparison">
+              <span><i></i> Observed</span>
+              <button type="button" data-series="forecast_kwh" aria-pressed="true">Ridge</button>
+              <button type="button" data-series="baseline_kwh" aria-pressed="false">Weekly baseline</button>
+            </div>
+            <canvas id="forecast-chart" role="img" aria-label="Hourly electricity demand in kWh on the final two days of a synthetic holdout"></canvas>
+            <p id="forecast-error" class="note" aria-live="polite"></p>
+            <noscript><p class="note">Ridge MAE 1.36 kWh. Weekly baseline MAE 2.38 kWh.</p></noscript>
+          </div>
+          <div class="project-info">
+            <div class="project-title"><h3>Energy Demand Forecaster</h3><span class="category">TIME SERIES</span></div>
+            <p>Forecasts the next 24 hours and compares model error against a weekly seasonal baseline.</p>
+            <div class="project-foot"><span>Python · scikit-learn · Time series</span><a href="https://github.com/Anatew/energy-demand-forecaster">View source</a></div>
+          </div>
+        </article>
+
+        <article class="project lora" data-tags="iot software">
+          <div class="lora-info project-info">
+            <p class="eyebrow">CONNECTED DEVICES</p>
+            <h3>LoRa Telemetry Monitor</h3>
+            <p>A dashboard for inspecting packet delivery, duplicate readings, and abrupt temperature changes in a simulated sensor network.</p>
+            <dl class="metrics"><div><dt>Packet delivery</dt><dd>90%</dd></div><div><dt>Missing packets</dt><dd>3</dd></div></dl>
+            <p class="note">Sample device in the bundled demo</p>
+            <div class="project-foot"><span>Python · LoRa · Telemetry</span><a href="https://github.com/Anatew/lora-telemetry-monitor">View source</a></div>
+          </div>
+          <div class="lora-image"><img src="assets/lora.webp" loading="lazy" width="1080" height="896" alt="LoRa dashboard chart with visible packet gaps and highlighted temperature changes"></div>
+        </article>
+
+        <article class="project compact" data-tags="ai iot">
+          <div class="project-info">
+            <div class="project-title"><h3>IoT Manual Answer Benchmark</h3><span class="category">AI EVALUATION</span></div>
+            <p>Tests answer accuracy, citation matches, and abstention across a 40-question fictional device manual benchmark.</p>
+            <div class="project-foot"><span>Python · JSONL · Evaluation</span><a href="https://github.com/Anatew/iot-manual-answer-benchmark">View source</a></div>
+          </div>
+        </article>
+
+        <article class="project compact" data-tags="iot software">
+          <div class="project-info">
+            <div class="project-title"><h3>Elevator Quote Builder</h3><span class="category">SOFTWARE</span></div>
+            <p>Turns project requirements into itemized estimates with an IoT monitoring option and a saved quote history.</p>
+            <div class="project-foot"><span>Python · SQLite · JSON API</span><a href="https://github.com/Anatew/elevator-quote-builder">View source</a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <div class="about-inner frame">
+        <div class="about-copy">
+          <p class="eyebrow">ABOUT</p>
+          <h2>From sensors<br>to software<span>.</span></h2>
+          <p>I'm pursuing an integrated bachelor's and master's in Internet of Things at Devi Ahilya Vishwavidyalaya in Indore. My work spans supervised learning, low-power communications, and software that supports technical decisions.</p>
+          <p>I presented academic machine learning research at Cognizance 2026 at IIT Roorkee and helped teach an IoT hardware workshop for ECE students.</p>
+          <ul class="skills" aria-label="Technical skills">
+            <li>Python</li><li>C++</li><li>Java</li><li>scikit-learn</li><li>SQL</li><li>LoRa</li><li>Raspberry Pi</li>
+          </ul>
+        </div>
+        <div class="experience">
+          <h3>Experience &amp; education</h3>
+          <article>
+            <p class="date">MAR 2025 – MAR 2026</p>
+            <h4>City Elevators</h4>
+            <p>Project Coordinator &amp; Pre-Sales Technical Operator</p>
+          </article>
+          <article>
+            <p class="date">DEC 2024 – FEB 2025</p>
+            <h4>Cognicity Pvt. Ltd.</h4>
+            <p>Developer Intern</p>
+          </article>
+          <article>
+            <p class="date">EXPECTED SEP 2027</p>
+            <h4>Devi Ahilya Vishwavidyalaya</h4>
+            <p>Integrated bachelor's and master's in Internet of Things</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact frame" id="contact">
+      <div>
+        <p class="eyebrow">CONTACT</p>
+        <h2>Let’s talk<span>.</span></h2>
+        <p>Connect with me about software, machine learning, or IoT opportunities.</p>
+      </div>
+      <div class="actions">
+        <a class="button primary" href="https://www.linkedin.com/in/ananya-tewari">Connect on LinkedIn</a>
+        <a class="button outline" href="https://github.com/Anatew">Explore GitHub</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer frame">
+    <span>© 2026 Ananya Tewari</span><a href="#top">Back to top</a>
+  </footer>
+</body>
+</html>

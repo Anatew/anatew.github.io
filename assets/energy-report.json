@@ -1,0 +1,298 @@
+{
+  "metrics": {
+    "train_hours": 1176,
+    "holdout_hours": 336,
+    "ridge_mae_kwh": 1.3628584159789496,
+    "weekly_baseline_mae_kwh": 2.3789583333333333
+  },
+  "last_holdout_days": [
+    {
+      "timestamp": "2026-03-14T00:00:00+00:00",
+      "forecast_kwh": 14.871619703866255,
+      "baseline_kwh": 13.086,
+      "actual_kwh": 16.876
+    },
+    {
+      "timestamp": "2026-03-14T01:00:00+00:00",
+      "forecast_kwh": 13.690042513243792,
+      "baseline_kwh": 12.726,
+      "actual_kwh": 16.178
+    },
+    {
+      "timestamp": "2026-03-14T02:00:00+00:00",
+      "forecast_kwh": 13.983447024315188,
+      "baseline_kwh": 12.67,
+      "actual_kwh": 17.369
+    },
+    {
+      "timestamp": "2026-03-14T03:00:00+00:00",
+      "forecast_kwh": 14.11154482514926,
+      "baseline_kwh": 13.322,
+      "actual_kwh": 17.131
+    },
+    {
+      "timestamp": "2026-03-14T04:00:00+00:00",
+      "forecast_kwh": 14.874359716769208,
+      "baseline_kwh": 13.39,
+      "actual_kwh": 16.587
+    },
+    {
+      "timestamp": "2026-03-14T05:00:00+00:00",
+      "forecast_kwh": 14.840980573090121,
+      "baseline_kwh": 12.841,
+      "actual_kwh": 16.986
+    },
+    {
+      "timestamp": "2026-03-14T06:00:00+00:00",
+      "forecast_kwh": 14.390870074569703,
+      "baseline_kwh": 14.584,
+      "actual_kwh": 16.453
+    },
+    {
+      "timestamp": "2026-03-14T07:00:00+00:00",
+      "forecast_kwh": 14.01457783232018,
+      "baseline_kwh": 12.58,
+      "actual_kwh": 16.887
+    },
+    {
+      "timestamp": "2026-03-14T08:00:00+00:00",
+      "forecast_kwh": 19.402123388836984,
+      "baseline_kwh": 17.288,
+      "actual_kwh": 19.773
+    },
+    {
+      "timestamp": "2026-03-14T09:00:00+00:00",
+      "forecast_kwh": 19.406000435627778,
+      "baseline_kwh": 16.644,
+      "actual_kwh": 20.422
+    },
+    {
+      "timestamp": "2026-03-14T10:00:00+00:00",
+      "forecast_kwh": 19.365626888093903,
+      "baseline_kwh": 17.622,
+      "actual_kwh": 21.718
+    },
+    {
+      "timestamp": "2026-03-14T11:00:00+00:00",
+      "forecast_kwh": 20.176682776905125,
+      "baseline_kwh": 17.928,
+      "actual_kwh": 20.084
+    },
+    {
+      "timestamp": "2026-03-14T12:00:00+00:00",
+      "forecast_kwh": 20.48493976251853,
+      "baseline_kwh": 18.947,
+      "actual_kwh": 21.251
+    },
+    {
+      "timestamp": "2026-03-14T13:00:00+00:00",
+      "forecast_kwh": 21.063942999545993,
+      "baseline_kwh": 18.85,
+      "actual_kwh": 21.915
+    },
+    {
+      "timestamp": "2026-03-14T14:00:00+00:00",
+      "forecast_kwh": 19.647263307044174,
+      "baseline_kwh": 18.529,
+      "actual_kwh": 21.621
+    },
+    {
+      "timestamp": "2026-03-14T15:00:00+00:00",
+      "forecast_kwh": 20.863529211703813,
+      "baseline_kwh": 18.047,
+      "actual_kwh": 21.88
+    },
+    {
+      "timestamp": "2026-03-14T16:00:00+00:00",
+      "forecast_kwh": 20.928870149162762,
+      "baseline_kwh": 18.474,
+      "actual_kwh": 21.19
+    },
+    {
+      "timestamp": "2026-03-14T17:00:00+00:00",
+      "forecast_kwh": 19.96163169543102,
+      "baseline_kwh": 17.832,
+      "actual_kwh": 20.734
+    },
+    {
+      "timestamp": "2026-03-14T18:00:00+00:00",
+      "forecast_kwh": 19.854505230782436,
+      "baseline_kwh": 17.136,
+      "actual_kwh": 21.16
+    },
+    {
+      "timestamp": "2026-03-14T19:00:00+00:00",
+      "forecast_kwh": 14.536572936543221,
+      "baseline_kwh": 14.679,
+      "actual_kwh": 16.082
+    },
+    {
+      "timestamp": "2026-03-14T20:00:00+00:00",
+      "forecast_kwh": 14.60240203557273,
+      "baseline_kwh": 13.248,
+      "actual_kwh": 15.673
+    },
+    {
+      "timestamp": "2026-03-14T21:00:00+00:00",
+      "forecast_kwh": 14.474644601918879,
+      "baseline_kwh": 13.602,
+      "actual_kwh": 17.369
+    },
+    {
+      "timestamp": "2026-03-14T22:00:00+00:00",
+      "forecast_kwh": 14.632158370448566,
+      "baseline_kwh": 14.84,
+      "actual_kwh": 15.813
+    },
+    {
+      "timestamp": "2026-03-14T23:00:00+00:00",
+      "forecast_kwh": 14.291768467527469,
+      "baseline_kwh": 13.344,
+      "actual_kwh": 15.989
+    },
+    {
+      "timestamp": "2026-03-15T00:00:00+00:00",
+      "forecast_kwh": 14.57862982991318,
+      "baseline_kwh": 13.659,
+      "actual_kwh": 16.971
+    },
+    {
+      "timestamp": "2026-03-15T01:00:00+00:00",
+      "forecast_kwh": 14.071530523797614,
+      "baseline_kwh": 12.786,
+      "actual_kwh": 15.837
+    },
+    {
+      "timestamp": "2026-03-15T02:00:00+00:00",
+      "forecast_kwh": 14.704984530920441,
+      "baseline_kwh": 13.277,
+      "actual_kwh": 16.314
+    },
+    {
+      "timestamp": "2026-03-15T03:00:00+00:00",
+      "forecast_kwh": 14.875088508822508,
+      "baseline_kwh": 12.717,
+      "actual_kwh": 17.083
+    },
+    {
+      "timestamp": "2026-03-15T04:00:00+00:00",
+      "forecast_kwh": 14.569499748089381,
+      "baseline_kwh": 13.543,
+      "actual_kwh": 17.307
+    },
+    {
+      "timestamp": "2026-03-15T05:00:00+00:00",
+      "forecast_kwh": 14.808820501467487,
+      "baseline_kwh": 13.403,
+      "actual_kwh": 16.973
+    },
+    {
+      "timestamp": "2026-03-15T06:00:00+00:00",
+      "forecast_kwh": 14.202593128662995,
+      "baseline_kwh": 13.778,
+      "actual_kwh": 16.902
+    },
+    {
+      "timestamp": "2026-03-15T07:00:00+00:00",
+      "forecast_kwh": 14.642243104745722,
+      "baseline_kwh": 12.613,
+      "actual_kwh": 15.775
+    },
+    {
+      "timestamp": "2026-03-15T08:00:00+00:00",
+      "forecast_kwh": 16.978605307474833,
+      "baseline_kwh": 16.463,
+      "actual_kwh": 21.221
+    },
+    {
+      "timestamp": "2026-03-15T09:00:00+00:00",
+      "forecast_kwh": 17.28285798034833,
+      "baseline_kwh": 17.148,
+      "actual_kwh": 20.375
+    },
+    {
+      "timestamp": "2026-03-15T10:00:00+00:00",
+      "forecast_kwh": 17.657462980516897,
+      "baseline_kwh": 17.962,
+      "actual_kwh": 21.036
+    },
+    {
+      "timestamp": "2026-03-15T11:00:00+00:00",
+      "forecast_kwh": 17.018108879415188,
+      "baseline_kwh": 17.512,
+      "actual_kwh": 21.948
+    },
+    {
+      "timestamp": "2026-03-15T12:00:00+00:00",
+      "forecast_kwh": 17.91347476565554,
+      "baseline_kwh": 18.458,
+      "actual_kwh": 21.043
+    },
+    {
+      "timestamp": "2026-03-15T13:00:00+00:00",
+      "forecast_kwh": 18.038158203075007,
+      "baseline_kwh": 18.699,
+      "actual_kwh": 21.681
+    },
+    {
+      "timestamp": "2026-03-15T14:00:00+00:00",
+      "forecast_kwh": 17.876275852898125,
+      "baseline_kwh": 18.594,
+      "actual_kwh": 21.116
+    },
+    {
+      "timestamp": "2026-03-15T15:00:00+00:00",
+      "forecast_kwh": 18.29092091157878,
+      "baseline_kwh": 18.281,
+      "actual_kwh": 20.796
+    },
+    {
+      "timestamp": "2026-03-15T16:00:00+00:00",
+      "forecast_kwh": 17.780891737879546,
+      "baseline_kwh": 19.074,
+      "actual_kwh": 21.522
+    },
+    {
+      "timestamp": "2026-03-15T17:00:00+00:00",
+      "forecast_kwh": 17.47423562796211,
+      "baseline_kwh": 18.815,
+      "actual_kwh": 21.32
+    },
+    {
+      "timestamp": "2026-03-15T18:00:00+00:00",
+      "forecast_kwh": 17.51550440163656,
+      "baseline_kwh": 18.714,
+      "actual_kwh": 20.354
+    },
+    {
+      "timestamp": "2026-03-15T19:00:00+00:00",
+      "forecast_kwh": 14.151316964161989,
+      "baseline_kwh": 14.571,
+      "actual_kwh": 15.902
+    },
+    {
+      "timestamp": "2026-03-15T20:00:00+00:00",
+      "forecast_kwh": 13.881695523664552,
+      "baseline_kwh": 13.747,
+      "actual_kwh": 16.729
+    },
+    {
+      "timestamp": "2026-03-15T21:00:00+00:00",
+      "forecast_kwh": 14.87022619683888,
+      "baseline_kwh": 13.937,
+      "actual_kwh": 17.005
+    },
+    {
+      "timestamp": "2026-03-15T22:00:00+00:00",
+      "forecast_kwh": 14.182484325498606,
+      "baseline_kwh": 13.481,
+      "actual_kwh": 16.33
+    },
+    {
+      "timestamp": "2026-03-15T23:00:00+00:00",
+      "forecast_kwh": 14.08293494009844,
+      "baseline_kwh": 14.98,
+      "actual_kwh": 17.344
+    }
+  ]
+}
