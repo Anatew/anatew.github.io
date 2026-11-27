@@ -13,8 +13,9 @@
   <link rel="canonical" href="https://anatew.github.io/">
   <link rel="icon" type="image/png" href="assets/icon.png">
   <link rel="preload" href="assets/hero.webp" as="image">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="styles.css?v=motion">
   <script src="portfolio.js" defer></script>
+  <script src="motion.js" defer></script>
   <title>Ananya Tewari | Software, AI &amp; IoT</title>
 </head>
 <body>
@@ -31,22 +32,22 @@
     </nav>
     <div class="hero-main frame">
       <p class="eyebrow">SOFTWARE / AI / IoT</p>
-      <h1>Ananya<br>Tewari<span>.</span></h1>
+      <h1 aria-label="Ananya Tewari"><span class="hero-line">Ananya</span><span class="hero-line">Tewari<span class="hero-dot">.</span></span></h1>
       <p class="hero-summary">I build software and machine learning projects, from support workflows to connected devices.</p>
       <div class="actions">
         <a class="button primary" href="#work">Explore projects</a>
-        <a class="button outline" href="https://github.com/Anatew">GitHub</a>
+        <button class="button outline reel-open" id="open-reel" type="button" aria-haspopup="dialog" hidden><span class="play-icon" aria-hidden="true"></span>Play project reel</button>
       </div>
     </div>
     <div class="hero-foot frame">
       <span>INDORE, INDIA</span>
-      <span>SOFTWARE &amp; CONNECTED SYSTEMS</span>
+      <a class="hero-cue" href="#work">Scroll to work<span aria-hidden="true"></span></a>
     </div>
   </header>
 
   <main>
     <section class="work frame" id="work">
-      <div class="section-head">
+      <div class="section-head" data-reveal>
         <div>
           <p class="eyebrow">PORTFOLIO</p>
           <h2>Selected work<span>.</span></h2>
@@ -59,7 +60,7 @@
         </div>
       </div>
       <div class="project-grid">
-        <article class="project" data-tags="ai software">
+        <article class="project" data-tags="ai software" data-reveal>
           <div class="project-media ticket-media">
             <div class="demo-head"><span>Ticket routing demo</span><span class="micro">TEXT CLASSIFICATION</span></div>
             <form id="ticket-form" class="ticket-form">
@@ -79,7 +80,7 @@
           </div>
         </article>
 
-        <article class="project" data-tags="ai iot">
+        <article class="project" data-tags="ai iot" data-reveal>
           <div class="project-media energy-media">
             <div class="demo-head"><span>Hourly electricity demand</span><span class="micro">SYNTHETIC HOLDOUT</span></div>
             <div class="chart-key" role="group" aria-label="Forecast comparison">
@@ -98,7 +99,7 @@
           </div>
         </article>
 
-        <article class="project lora" data-tags="iot software">
+        <article class="project lora" data-tags="iot software" data-reveal>
           <div class="lora-info project-info">
             <p class="eyebrow">CONNECTED DEVICES</p>
             <h3>LoRa Telemetry Monitor</h3>
@@ -110,7 +111,7 @@
           <div class="lora-image"><img src="assets/lora.webp" loading="lazy" width="1080" height="896" alt="LoRa dashboard chart with visible packet gaps and highlighted temperature changes"></div>
         </article>
 
-        <article class="project compact" data-tags="ai iot">
+        <article class="project compact" data-tags="ai iot" data-reveal>
           <div class="project-info">
             <div class="project-title"><h3>IoT Manual Answer Benchmark</h3><span class="category">AI EVALUATION</span></div>
             <p>Tests answer accuracy, citation matches, and abstention across a 40-question fictional device manual benchmark.</p>
@@ -118,7 +119,7 @@
           </div>
         </article>
 
-        <article class="project compact" data-tags="iot software">
+        <article class="project compact" data-tags="iot software" data-reveal>
           <div class="project-info">
             <div class="project-title"><h3>Elevator Quote Builder</h3><span class="category">SOFTWARE</span></div>
             <p>Turns project requirements into itemized estimates with an IoT monitoring option and a saved quote history.</p>
@@ -130,7 +131,7 @@
 
     <section class="about" id="about">
       <div class="about-inner frame">
-        <div class="about-copy">
+        <div class="about-copy" data-reveal>
           <p class="eyebrow">ABOUT</p>
           <h2>From sensors<br>to software<span>.</span></h2>
           <p>I'm pursuing an integrated bachelor's and master's in Internet of Things at Devi Ahilya Vishwavidyalaya in Indore. My work spans supervised learning, low-power communications, and software that supports technical decisions.</p>
@@ -139,7 +140,7 @@
             <li>Python</li><li>C++</li><li>Java</li><li>scikit-learn</li><li>SQL</li><li>LoRa</li><li>Raspberry Pi</li>
           </ul>
         </div>
-        <div class="experience">
+        <div class="experience" data-reveal>
           <h3>Experience &amp; education</h3>
           <article>
             <p class="date">MAR 2025 – MAR 2026</p>
@@ -160,7 +161,7 @@
       </div>
     </section>
 
-    <section class="contact frame" id="contact">
+    <section class="contact frame" id="contact" data-reveal>
       <div>
         <p class="eyebrow">CONTACT</p>
         <h2>Let’s talk<span>.</span></h2>
@@ -176,5 +177,67 @@
   <footer class="footer frame">
     <span>© 2026 Ananya Tewari</span><a href="#top">Back to top</a>
   </footer>
+  <dialog class="reel" id="project-reel" aria-labelledby="reel-title">
+    <div class="reel-top">
+      <h2 id="reel-title">Project reel</h2>
+      <button type="button" class="reel-control" id="close-reel" autofocus>Close</button>
+    </div>
+    <div class="reel-stage">
+      <article class="reel-scene reel-ticket" data-reel-scene>
+        <div class="reel-info">
+          <p class="eyebrow">APPLIED AI</p>
+          <h3>Support Ticket Triage</h3>
+          <p>A text classifier routes requests into five support queues and sends uncertain cases for review.</p>
+          <a href="https://github.com/Anatew/support-ticket-triage">View source</a>
+        </div>
+        <div class="reel-visual">
+          <div class="reel-ticket-card">
+            <p class="micro">SUPPORT REQUEST</p>
+            <p>“My card was charged twice. Can you refund the payment?”</p>
+            <div class="reel-ticket-result"><span>Suggested queue</span><strong>Billing</strong></div>
+          </div>
+        </div>
+      </article>
+      <article class="reel-scene reel-energy" data-reel-scene hidden>
+        <div class="reel-info">
+          <p class="eyebrow">TIME SERIES</p>
+          <h3>Energy Demand Forecaster</h3>
+          <p>Forecasts 24 hours of electricity demand and compares performance against a weekly baseline.</p>
+          <a href="https://github.com/Anatew/energy-demand-forecaster">View source</a>
+        </div>
+        <div class="reel-visual">
+          <div class="reel-chart-card">
+            <p class="micro">OBSERVED AND PREDICTED DEMAND</p>
+            <canvas id="reel-chart" role="img" aria-label="Observed and predicted demand in kWh on the final two synthetic holdout days"></canvas>
+            <p class="note">Synthetic holdout · Ridge MAE 1.36 kWh</p>
+          </div>
+        </div>
+      </article>
+      <article class="reel-scene reel-lora" data-reel-scene hidden>
+        <div class="reel-info">
+          <p class="eyebrow">CONNECTED DEVICES</p>
+          <h3>LoRa Telemetry Monitor</h3>
+          <p>A sensor dashboard that shows delivery gaps, duplicate packets, and temperature changes.</p>
+          <a href="https://github.com/Anatew/lora-telemetry-monitor">View source</a>
+        </div>
+        <div class="reel-visual">
+          <img src="assets/lora.webp" width="1080" height="896" loading="lazy" alt="The LoRa dashboard shows three missing packets and two temperature changes.">
+        </div>
+      </article>
+    </div>
+    <div class="reel-bottom">
+      <div class="reel-chapters" role="group" aria-label="Project chapters">
+        <button type="button" class="reel-chapter" aria-label="Show Support Ticket Triage" aria-current="true"><span></span></button>
+        <button type="button" class="reel-chapter" aria-label="Show Energy Demand Forecaster"><span></span></button>
+        <button type="button" class="reel-chapter" aria-label="Show LoRa Telemetry Monitor"><span></span></button>
+      </div>
+      <div class="reel-controls" role="group" aria-label="Reel playback">
+        <button type="button" class="reel-control" id="reel-previous">Previous</button>
+        <button type="button" class="reel-control" id="reel-play">Play</button>
+        <button type="button" class="reel-control" id="reel-next">Next</button>
+      </div>
+    </div>
+    <p class="visually-hidden" id="reel-status" role="status"></p>
+  </dialog>
 </body>
 </html>
